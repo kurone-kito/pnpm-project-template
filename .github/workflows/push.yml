@@ -51,6 +51,7 @@ jobs:
           - 22.x
           - 24.x
           - 26.x
+          - 27.x
         platform:
           - os: ubuntu-24.04-arm
             shell: bash
