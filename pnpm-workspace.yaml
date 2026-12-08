@@ -1,27 +1,32 @@
 autoDedupe: true
 configDependencies:
-  "@pnpm/plugin-types-fixer": 0.1.0+sha512-bLww63gRHi7siYTqFJb5qNdcXadU0jv20Et6z5AryMZ7FlLolbEJOrXLpg8+amQZNHHNW1dfFUBGVw/9ezQbFg==
+  '@pnpm/plugin-types-fixer': 0.1.0+sha512-bLww63gRHi7siYTqFJb5qNdcXadU0jv20Et6z5AryMZ7FlLolbEJOrXLpg8+amQZNHHNW1dfFUBGVw/9ezQbFg==
 engineStrict: true
 gitChecks: false
 ignoreWorkspaceRootCheck: true
 linkWorkspacePackages: true
 minimumReleaseAgeExclude:
-  - "@pnpm/exe.android-arm64@12.28.0"
-  - "@pnpm/exe.android-x64@12.28.0"
-  - "@pnpm/exe.darwin-arm64@12.28.0"
-  - "@pnpm/exe.darwin-x64@12.28.0"
-  - "@pnpm/exe.freebsd-x64@12.28.0"
-  - "@pnpm/exe.linux-arm64-musl@12.28.0"
-  - "@pnpm/exe.linux-arm64@12.28.0"
-  - "@pnpm/exe.linux-loong64@12.28.0"
-  - "@pnpm/exe.linux-ppc64@12.28.0"
-  - "@pnpm/exe.linux-riscv64@12.28.0"
-  - "@pnpm/exe.linux-s390x@12.28.0"
-  - "@pnpm/exe.linux-x64-musl@12.28.0"
-  - "@pnpm/exe.linux-x64@12.28.0"
-  - "@pnpm/exe.netbsd-x64@12.28.0"
-  - "@pnpm/exe.win32-arm64@12.28.0"
-  - "@pnpm/exe.win32-x64@12.28.0"
+  - '@kurone-kito/biome-config@0.24.0-alpha.2'
+  - '@kurone-kito/commitlint-config@0.24.0-alpha.2'
+  - '@kurone-kito/cspell-config@0.24.0-alpha.2'
+  - '@kurone-kito/lint-staged-config@0.24.0-alpha.2'
+  - '@kurone-kito/markdownlint-config@0.24.0-alpha.2'
+  - '@pnpm/exe.android-arm64@12.28.0'
+  - '@pnpm/exe.android-x64@12.28.0'
+  - '@pnpm/exe.darwin-arm64@12.28.0'
+  - '@pnpm/exe.darwin-x64@12.28.0'
+  - '@pnpm/exe.freebsd-x64@12.28.0'
+  - '@pnpm/exe.linux-arm64-musl@12.28.0'
+  - '@pnpm/exe.linux-arm64@12.28.0'
+  - '@pnpm/exe.linux-loong64@12.28.0'
+  - '@pnpm/exe.linux-ppc64@12.28.0'
+  - '@pnpm/exe.linux-riscv64@12.28.0'
+  - '@pnpm/exe.linux-s390x@12.28.0'
+  - '@pnpm/exe.linux-x64-musl@12.28.0'
+  - '@pnpm/exe.linux-x64@12.28.0'
+  - '@pnpm/exe.netbsd-x64@12.28.0'
+  - '@pnpm/exe.win32-arm64@12.28.0'
+  - '@pnpm/exe.win32-x64@12.28.0'
   - pnpm@12.28.0
 minimumReleaseAgeExcludePrune: true
 minimumReleaseAgeStrict: true
