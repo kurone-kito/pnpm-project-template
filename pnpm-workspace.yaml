@@ -1,46 +1,33 @@
 autoDedupe: true
 configDependencies:
-  "@pnpm/plugin-types-fixer": 0.1.0+sha512-bLww63gRHi7siYTqFJb5qNdcXadU0jv20Et6z5AryMZ7FlLolbEJOrXLpg8+amQZNHHNW1dfFUBGVw/9ezQbFg==
+  '@pnpm/plugin-types-fixer': 0.1.0+sha512-bLww63gRHi7siYTqFJb5qNdcXadU0jv20Et6z5AryMZ7FlLolbEJOrXLpg8+amQZNHHNW1dfFUBGVw/9ezQbFg==
 engineStrict: true
 gitChecks: false
 ignoreWorkspaceRootCheck: true
 linkWorkspacePackages: true
 minimumReleaseAgeExclude:
-  - "@commitlint/cli@21.3.0"
-  - "@commitlint/config-conventional@21.3.0"
-  - "@commitlint/config-validator@21.3.0"
-  - "@commitlint/ensure@21.3.0"
-  - "@commitlint/format@21.3.0"
-  - "@commitlint/is-ignored@21.3.0"
-  - "@commitlint/lint@21.3.0"
-  - "@commitlint/load@21.3.0"
-  - "@commitlint/parse@21.3.0"
-  - "@commitlint/read@21.3.0"
-  - "@commitlint/resolve-extends@21.3.0"
-  - "@commitlint/rules@21.3.0"
-  - "@commitlint/types@21.3.0"
-  - "@cspell/cspell-bundled-dicts@10.6.0"
-  - "@cspell/cspell-json-reporter@10.6.0"
-  - "@cspell/cspell-performance-monitor@10.6.0"
-  - "@cspell/cspell-pipe@10.6.0"
-  - "@cspell/cspell-resolver@10.6.0"
-  - "@cspell/cspell-service-bus@10.6.0"
-  - "@cspell/cspell-types@10.6.0"
-  - "@cspell/cspell-worker@10.6.0"
-  - "@cspell/dynamic-import@10.6.0"
-  - "@cspell/filetypes@10.6.0"
-  - "@cspell/rpc@10.6.0"
-  - "@cspell/url@10.6.0"
-  - cspell-config-lib@10.6.0
-  - cspell-dictionary@10.6.0
-  - cspell-gitignore@10.6.0
-  - cspell-glob@10.6.0
-  - cspell-grammar@10.6.0
-  - cspell-io@10.6.0
-  - cspell-lib@10.6.0
-  - cspell-trie-lib@10.6.0
-  - cspell@10.6.0
-  - lint-staged@17.6.3
+  - '@kurone-kito/biome-config@0.24.0-alpha.2'
+  - '@kurone-kito/commitlint-config@0.24.0-alpha.2'
+  - '@kurone-kito/cspell-config@0.24.0-alpha.2'
+  - '@kurone-kito/lint-staged-config@0.24.0-alpha.2'
+  - '@kurone-kito/markdownlint-config@0.24.0-alpha.2'
+  - '@pnpm/exe.android-arm64@12.28.0'
+  - '@pnpm/exe.android-x64@12.28.0'
+  - '@pnpm/exe.darwin-arm64@12.28.0'
+  - '@pnpm/exe.darwin-x64@12.28.0'
+  - '@pnpm/exe.freebsd-x64@12.28.0'
+  - '@pnpm/exe.linux-arm64-musl@12.28.0'
+  - '@pnpm/exe.linux-arm64@12.28.0'
+  - '@pnpm/exe.linux-loong64@12.28.0'
+  - '@pnpm/exe.linux-ppc64@12.28.0'
+  - '@pnpm/exe.linux-riscv64@12.28.0'
+  - '@pnpm/exe.linux-s390x@12.28.0'
+  - '@pnpm/exe.linux-x64-musl@12.28.0'
+  - '@pnpm/exe.linux-x64@12.28.0'
+  - '@pnpm/exe.netbsd-x64@12.28.0'
+  - '@pnpm/exe.win32-arm64@12.28.0'
+  - '@pnpm/exe.win32-x64@12.28.0'
+  - pnpm@12.28.0
 minimumReleaseAgeExcludePrune: true
 minimumReleaseAgeStrict: true
 shellEmulator: true
