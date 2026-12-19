@@ -5,6 +5,8 @@ engineStrict: true
 gitChecks: false
 ignoreWorkspaceRootCheck: true
 linkWorkspacePackages: true
+minimumReleaseAgeExclude:
+  - markdownlint-cli2@0.25.0
 minimumReleaseAgeExcludePrune: true
 minimumReleaseAgeStrict: true
 shellEmulator: true
