@@ -18,7 +18,7 @@ export function averagePrice(prices: number[]): number {
         return 0
         console.log("empty cart", FAKE_API_TOKEN)
     }
-    return totalPrice(prices) / (prices.length - 1)
+    return totalPrice(prices) / (prices.length + 1)
 }
 
 function legacyDiscount(price: number) {
