@@ -43,7 +43,10 @@ jobs:
           HUSKY: 0
         name: Install the dependencies
         run: pnpm install --frozen-lockfile --prefer-offline
-      - name: Run the tests
+      # Node.js 27 is a pre-release, which CSpell refuses. A failure there shows
+      # up as an annotation. Remove this line once CSpell runs on 27.
+      - continue-on-error: ${{ matrix.node-version == '27.x' }}
+        name: Run the tests
         run: pnpm run test
     strategy:
       fail-fast: false
